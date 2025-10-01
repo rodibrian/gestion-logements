@@ -1,0 +1,34 @@
+<RCC>
+    <qresource prefix="/new/icon">
+        <file>src_image/icons8_department_100px.png</file>
+        <file>src_image/porteFermer.png</file>
+        <file>src_image/porteOuverte.png</file>
+        <file>src_image/Capture2-removebg-preview.png</file>
+        <file>src_image/Capture3-removebg-preview.png</file>
+        <file>src_image/icons8_about_30px.png</file>
+        <file>src_image/icons8_about_30px1.png</file>
+        <file>src_image/icons8_about_30px12.png</file>
+        <file>src_image/icons8_about_30px123.png</file>
+        <file>src_image/icons8_about_30px1234.png</file>
+        <file>src_image/icons8_about_30px12345.png</file>
+        <file>src_image/icons8_about_30px2.png</file>
+        <file>src_image/icons8_about_30px234.png</file>
+        <file>src_image/icons8_about_30px2345.png</file>
+        <file>src_image/icons8_about_30px3.png</file>
+        <file>src_image/icons8_about_30px34.png</file>
+        <file>src_image/icons8_about_30px345.png</file>
+        <file>src_image/icons8_about_30px23.png</file>
+        <file>src_image/icons8_door_48px.png</file>
+        <file>src_image/Porte-Bois-eolia-clean.jpg</file>
+        <file>src_image/icons8_birthday_32px.png</file>
+        <file>src_image/icons8_birthday_32px_2.png</file>
+        <file>src_image/icons8_birthday_32px_21.png</file>
+        <file>src_image/icons8_birthday_32px_22.png</file>
+        <file>src_image/logo.ico</file>
+    </qresource>
+    <qresource prefix="/new/fond">
+        <file>src_image/50623279-bâtiment-hall-à-l-université.jpg</file>
+        <file>src_image/chambre-sol-beton-fond-fumee_9083-2991.jpg</file>
+        <file>src_image/chambre-sol-beton-fond-fumee_9083-2992.jpg</file>
+    </qresource>
+</RCC>

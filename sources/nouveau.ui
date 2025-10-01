@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Nouveau</class>
+ <widget class="QWidget" name="Nouveau">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>725</width>
+    <height>517</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Ajout d'un(e) nouveau(lle) étudiant(e)</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="src_image.qrc">
+    <normaloff>:/new/icon/src_image/logo.ico</normaloff>:/new/icon/src_image/logo.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background: gray;</string>
+  </property>
+  <widget class="QWidget" name="widget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>731</width>
+     <height>521</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Signo</family>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background: transparent;
+color: silver;</string>
+   </property>
+   <widget class="QLabel" name="labelNaissance">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>180</y>
+      <width>151</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: transparent;
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Date de naissance</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelInfoBatiment_2">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>340</y>
+      <width>181</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: transparent;
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Batiment</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="inputPrenoms">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>90</y>
+      <width>261</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: #fff;</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="inputNom">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>90</y>
+      <width>241</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: #fff;</string>
+    </property>
+   </widget>
+   <widget class="QDateEdit" name="inputNaissance">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>180</y>
+      <width>241</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelMentionEtNiveau">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>270</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: transparent;
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Mention &amp; Niveau</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelAjout">
+    <property name="geometry">
+     <rect>
+      <x>-20</x>
+      <y>0</y>
+      <width>751</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: transparent;
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Ajout d'un nouveau étudiants</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="choixLogement">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>380</y>
+      <width>71</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgba(0,0,0,.8);background: #fff;</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelInfoBatiment">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>340</y>
+      <width>71</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: transparent;
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Porte</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="choixNiveau">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>270</y>
+      <width>261</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: #fff;color: rgba(0,0,0,.8);</string>
+    </property>
+    <item>
+     <property name="text">
+      <string>Licence 1</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Licence 2</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Licence 3</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Master 1</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QComboBox" name="choixBatiment">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>380</y>
+      <width>181</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgba(0,0,0,.8);background: #fff;</string>
+    </property>
+    <item>
+     <property name="text">
+      <string>A</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>B</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>C</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>D</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>E</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>F</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>G</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QPushButton" name="btnEnregistrer">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>460</y>
+      <width>151</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 5px;
+border: 1px solid silver;
+background: rgba(0,0,0,.5);
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Enregistrer</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_about_30px3.png</normaloff>:/new/icon/src_image/icons8_about_30px3.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>25</width>
+      <height>25</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="choixMention">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>270</y>
+      <width>241</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: #fff;color: rgba(0,0,0,.8);</string>
+    </property>
+    <item>
+     <property name="text">
+      <string>Math Infos Appli</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Physique Chimie</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Gestion</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Economie</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Droit</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Philosophie</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Francais</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Histoire</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Geographie</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>ISSED</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="labelNomEtPrenoms">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>90</y>
+      <width>131</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: transparent;
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Nom &amp; Prenoms</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnAnnuler">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>460</y>
+      <width>161</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 5px;
+border: 1px solid silver;
+background: rgba(0,0,0,.5);
+color: silver;</string>
+    </property>
+    <property name="text">
+     <string>Annuler</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_about_30px12345.png</normaloff>:/new/icon/src_image/icons8_about_30px12345.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>25</width>
+      <height>25</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>731</width>
+      <height>531</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #262626;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <zorder>label</zorder>
+   <zorder>labelNaissance</zorder>
+   <zorder>labelInfoBatiment_2</zorder>
+   <zorder>inputPrenoms</zorder>
+   <zorder>inputNom</zorder>
+   <zorder>inputNaissance</zorder>
+   <zorder>labelMentionEtNiveau</zorder>
+   <zorder>labelAjout</zorder>
+   <zorder>choixLogement</zorder>
+   <zorder>labelInfoBatiment</zorder>
+   <zorder>choixNiveau</zorder>
+   <zorder>choixBatiment</zorder>
+   <zorder>btnEnregistrer</zorder>
+   <zorder>choixMention</zorder>
+   <zorder>labelNomEtPrenoms</zorder>
+   <zorder>btnAnnuler</zorder>
+  </widget>
+ </widget>
+ <resources>
+  <include location="src_image.qrc"/>
+ </resources>
+ <connections/>
+</ui>

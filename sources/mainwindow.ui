@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gestion des logements</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="src_image.qrc">
+    <normaloff>:/new/icon/src_image/logo.ico</normaloff>:/new/icon/src_image/logo.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background: silver;</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background: rgba(0,0,0,.6);</string>
+   </property>
+   <widget class="QPushButton" name="btnListes">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>110</y>
+      <width>421</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 10px;
+background : rgba(255,255,255,.7);
+color: #000;</string>
+    </property>
+    <property name="text">
+     <string>Listes Etudiants</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_about_30px345.png</normaloff>:/new/icon/src_image/icons8_about_30px345.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>40</width>
+      <height>40</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnRepartition">
+    <property name="geometry">
+     <rect>
+      <x>520</x>
+      <y>110</y>
+      <width>381</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 10px;
+background : rgba(255,255,255,.7);
+color: #000;</string>
+    </property>
+    <property name="text">
+     <string>Répartition logements</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_about_30px12.png</normaloff>:/new/icon/src_image/icons8_about_30px12.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>40</width>
+      <height>40</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnAbout">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>180</y>
+      <width>421</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 10px;
+background : rgba(255,255,255,.7);
+color: #000;</string>
+    </property>
+    <property name="text">
+     <string>A propos de l'application</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_about_30px.png</normaloff>:/new/icon/src_image/icons8_about_30px.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>40</width>
+      <height>40</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnQuit">
+    <property name="geometry">
+     <rect>
+      <x>520</x>
+      <y>180</y>
+      <width>381</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>12</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 10px;
+background : rgba(255,255,255,.7);
+color: #000;</string>
+    </property>
+    <property name="text">
+     <string>Quitter l'application</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_about_30px2.png</normaloff>:/new/icon/src_image/icons8_about_30px2.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>40</width>
+      <height>40</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1011</width>
+      <height>621</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: rgba(0,0,0,.6);
+background-color: rgba(0,0,0,.6);
+opacity: .5;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="textFormat">
+     <enum>Qt::AutoText</enum>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="src_image.qrc">:/new/fond/src_image/paysage-urbain-dessin-anime-academie-universitaire-pour-etudiants-fond-architecture-universitaire_212168-968.jpg</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignHCenter|Qt::AlignTop</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnBatiment">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>330</y>
+      <width>261</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Bauhaus 93</family>
+      <pointsize>36</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="layoutDirection">
+     <enum>Qt::LeftToRight</enum>
+    </property>
+    <property name="autoFillBackground">
+     <bool>false</bool>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 10px;
+background: rgba(0,0,0,.8);
+color: white;</string>
+    </property>
+    <property name="text">
+     <string>00</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_department_100px.png</normaloff>:/new/icon/src_image/icons8_department_100px.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>250</width>
+      <height>250</height>
+     </size>
+    </property>
+    <property name="autoRepeat">
+     <bool>false</bool>
+    </property>
+    <property name="autoExclusive">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnPorte">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>330</y>
+      <width>291</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Bauhaus 93</family>
+      <pointsize>36</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="layoutDirection">
+     <enum>Qt::LeftToRight</enum>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 10px;
+background: rgba(0,0,0,.8);
+color: white;</string>
+    </property>
+    <property name="text">
+     <string>00/00</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_door_48px.png</normaloff>:/new/icon/src_image/icons8_door_48px.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>500</width>
+      <height>500</height>
+     </size>
+    </property>
+    <property name="autoRepeat">
+     <bool>false</bool>
+    </property>
+    <property name="autoExclusive">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnEtudiant">
+    <property name="geometry">
+     <rect>
+      <x>660</x>
+      <y>330</y>
+      <width>251</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Bauhaus 93</family>
+      <pointsize>36</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="layoutDirection">
+     <enum>Qt::LeftToRight</enum>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius: 10px;
+background: rgba(0,0,0,.8);
+color: white;</string>
+    </property>
+    <property name="text">
+     <string>00</string>
+    </property>
+    <property name="icon">
+     <iconset resource="src_image.qrc">
+      <normaloff>:/new/icon/src_image/icons8_about_30px345.png</normaloff>:/new/icon/src_image/icons8_about_30px345.png</iconset>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>250</width>
+      <height>250</height>
+     </size>
+    </property>
+    <property name="autoRepeat">
+     <bool>false</bool>
+    </property>
+    <property name="autoExclusive">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>420</x>
+      <y>20</y>
+      <width>221</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Signo</family>
+      <pointsize>36</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background: transparent;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="src_image.qrc">:/new/icon/src_image/Capture3-removebg-preview.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <zorder>label</zorder>
+   <zorder>btnListes</zorder>
+   <zorder>btnRepartition</zorder>
+   <zorder>btnAbout</zorder>
+   <zorder>btnQuit</zorder>
+   <zorder>btnBatiment</zorder>
+   <zorder>btnPorte</zorder>
+   <zorder>btnEtudiant</zorder>
+   <zorder>label_2</zorder>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources>
+  <include location="src_image.qrc"/>
+ </resources>
+ <connections/>
+</ui>

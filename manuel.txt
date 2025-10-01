@@ -1,0 +1,93 @@
+==============================================
+MANUEL D’UTILISATION – GESTION DE LOGEMENTS
+==============================================
+
+Université de Toamasina
+----------------------------------------------
+Faculté de Droit, Sciences Économiques, Gestion, 
+Mathématiques, Informatiques et Applications
+
+Mention : Mathématiques, Informatiques et Applications  
+Niveau : Licence 3 – MIA Barikadimy  
+Auteur : Jacquino  
+Encadrant : Mr. Tina  
+Année universitaire : 2019-2020  
+Code : 000NM/19  
+
+----------------------------------------------
+SOMMAIRE
+----------------------------------------------
+A. Présentation du programme  
+B. Mode d’utilisation du programme  
+C. Base de données du programme  
+D. À propos du programme  
+
+----------------------------------------------
+A. Présentation du programme
+----------------------------------------------
+L’application **GESTION DE LOGEMENTS** est un logiciel développé en **C++/Qt**.  
+Elle simule la gestion des logements étudiants dans le campus de l’Université de Toamasina.
+
+Objectifs :  
+- Faciliter l’enregistrement des étudiants logés.  
+- Suivre l’occupation des chambres par bâtiment.  
+- Ajouter, consulter, supprimer les informations d’un étudiant.  
+- Vérifier la disponibilité des places (limitées à 4 personnes par chambre).  
+
+----------------------------------------------
+B. Mode d’utilisation du programme
+----------------------------------------------
+L’interface principale comporte :  
+- 2 boutons principaux (Liste des étudiants / Répartition des logements).  
+- 2 boutons secondaires (À propos / Quitter).  
+- 3 indicateurs de statistiques : nombre de bâtiments, nombre d’étudiants, nombre de chambres libres.  
+
+1. **Liste des étudiants**  
+   - Affiche la liste complète des étudiants par bâtiment.  
+   - Barre de recherche intégrée pour filtrer rapidement.  
+   - 3 actions possibles :  
+     • Supprimer un étudiant sélectionné  
+     • Afficher ses informations  
+     • Ajouter un nouvel étudiant (avec choix du bâtiment et de la chambre).  
+   - Si la chambre est déjà complète (4 personnes), un message d’erreur s’affiche.
+
+2. **Répartition des logements**  
+   - Affiche la structure des bâtiments (A à G, 40 portes chacun, 4 places/porte).  
+   - En sélectionnant un bâtiment, on voit toutes les portes disponibles.  
+   - En sélectionnant une chambre, on consulte la liste des étudiants logés.  
+   - Actions possibles :  
+     • Ajouter un étudiant dans la chambre  
+     • Supprimer un étudiant  
+     • Consulter les informations  
+
+3. **À propos**  
+   - Affiche les informations de l’auteur et du projet.  
+
+4. **Quitter**  
+   - Ferme directement l’application.  
+
+----------------------------------------------
+C. Base de données du programme
+----------------------------------------------
+Le logiciel utilise une base de données simple sous forme de **fichiers texte** :  
+- `allStudy.save` → stocke les informations des étudiants.  
+- `autoInc.save` → gère l’incrémentation automatique des identifiants.  
+
+Ces fichiers se trouvent dans le répertoire du programme et sont lisibles via un éditeur de texte.  
+
+----------------------------------------------
+D. À propos du programme
+----------------------------------------------
+Cette version constitue une première étape dans la réalisation d’un outil de gestion des logements universitaires.  
+Fonctionnalités disponibles :  
+- Ajouter un étudiant  
+- Supprimer un étudiant  
+- Consulter ses informations  
+- Vérifier la disponibilité des chambres  
+
+Ce logiciel constitue un appui à l’organisation des logements universitaires.  
+
+----------------------------------------------
+Auteur : Rodi Brian
+Encadrant : Mr. Tina  
+Année universitaire : 2019-2020  
